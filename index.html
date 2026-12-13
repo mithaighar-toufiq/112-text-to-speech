@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#112 Text to Speech</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="48" height="48" viewBox="0 0 48 48"><path d="M8 18h8l14-11v34L16 30H8z" fill="#ffc98a"/><path d="M36 16a10 10 0 0 1 0 16M40 11a16 16 0 0 1 0 26" fill="none" stroke="#fff2e2" stroke-width="3" stroke-linecap="round"/></svg>
+<div><div class="tag">#112 &middot; Intermediate</div><h1>Text to Speech</h1></div></header>
+<main>
+<section class="card">
+<label>Text to speak</label>
+<textarea id="text" placeholder="Type or paste text here…">Welcome to Type Flow's sister app. This voice is generated locally by your browser.</textarea>
+<p><span id="count">0</span> characters · <span id="words">0</span> words</p>
+<label>Voice</label><select id="voice" style="width:100%"><option value="">Default voice</option></select>
+<div class="row">
+<div><label>Rate: <span id="rateVal">1.0</span>×</label><input id="rate" type="range" min="0.5" max="2" step="0.1" value="1"></div>
+<div><label>Pitch: <span id="pitchVal">1.0</span></label><input id="pitch" type="range" min="0" max="2" step="0.1" value="1"></div>
+<div><label>Volume: <span id="volVal">100</span>%</label><input id="volume" type="range" min="0" max="1" step="0.05" value="1"></div>
+</div>
+<p class="err" id="err"></p>
+<div class="row"><button id="speakBtn">Speak</button><button id="queueBtn" class="ghost">Add to queue</button>
+<button id="pauseBtn" class="ghost">Pause</button><button id="resumeBtn" class="ghost">Resume</button><button id="stopBtn" class="ghost">Stop</button></div>
+</section>
+<section class="card"><h2 style="margin:0 0 10px;font-size:17px">Now speaking (word highlight)</h2>
+<div id="highlight"><span class="empty">Nothing spoken yet.</span></div>
+<h2 style="margin:18px 0 10px;font-size:17px">Queue</h2><div id="queue"><p class="empty">Queue is empty.</p></div>
+<h2 style="margin:18px 0 10px;font-size:17px">Saved phrases</h2>
+<div class="row"><button id="savePhraseBtn" class="ghost">Save current text as phrase</button></div>
+<div id="phrases" style="margin-top:10px"><p class="empty">No saved phrases.</p></div></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
